@@ -1,0 +1,8 @@
+venv/
+staged/
+tmp/
+__pycache__/
+*.zip
+*.tif
+*.EOF
+*.ok.json
