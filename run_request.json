@@ -1,0 +1,21 @@
+{
+  "aoi": [
+    75.85,
+    9.8,
+    76.45,
+    10.2
+  ],
+  "start": "2019-12-02",
+  "end": "2020-05-30",
+  "track": null,
+  "direction": null,
+  "mission": "S1A",
+  "swath": "IW3",
+  "pol": "VV",
+  "reference": "2020-02-12",
+  "exclude_dates": [],
+  "max_scenes": null,
+  "dest": "D:\\PSI_Kochi\\staged",
+  "workdir": "D:\\PSI_Kochi\\tmp",
+  "expect": "D:\\PSI_scripts\\date.txt"
+}
