@@ -1,0 +1,55 @@
+#################### TOPSAR CONFIGURATION (TEMPLATE) ######################
+# Dollar-brace placeholders are filled from environment variables by
+# render_config.py when the container starts. Do not edit paths here;
+# set environment variables instead.
+#####################################################################
+[PROJECT_DEFINITION]
+PROJECTFOLDER = ${PROJECTFOLDER}
+GRAPHSFOLDER = ${GRAPHSFOLDER}
+#####################################################################
+[PROC_OPTIONS]
+# Y / N OPTIONS
+OVERWRITE = ${OVERWRITE}
+SMARTHDD = ${SMARTHDD}
+PLOTTING = ${PLOTTING}
+#####################################################################
+[PROC_PARAMETERS]
+# SENSOR : S1
+SENSOR = ${SENSOR}
+POLARISATION = ${POLARISATION}
+MASTER = ${MASTER}
+# MASTER SEL : AUTO / FIRST / LAST / MANUAL
+MASTERSEL = ${MASTERSEL}
+EXTDEM = ${EXTDEM}
+#####################################################################
+[AOI_DEFINITION]
+#AOI_MODE OPTIONS WKT / BBOX / SHP / KML / GeoJSON
+AOI_MODE = ${AOI_MODE}
+LONMIN = ${LONMIN}
+LATMIN = ${LATMIN}
+LONMAX = ${LONMAX}
+LATMAX = ${LATMAX}
+WKT = ${WKT}
+AOI_FILE = ${AOI_FILE}
+#####################################################################
+[SEARCH_PARAMS]
+# Downloading is done by the WP2 staging step, never inside this container
+autoDownload = N
+TRACK = ${TRACK}
+beamMode = SLC
+START = ${START}
+END = ${END}
+SAT= ${SAT}
+ASF_USER =
+ASF_PASS =
+[SEARCH_PDOWNLOADS]
+NPD = 1
+#####################################################################
+[SNAP_GPT]
+SNAP_INSTALLATION_FOLDER = ${SNAP_INSTALLATION_FOLDER}
+SNAP_HOME_DIR = ${SNAP_HOME_DIR}
+#####################################################################
+[COMPUTING_RESOURCES]
+CPU = ${CPU}
+CACHE = ${CACHE}
+#####################################################################
