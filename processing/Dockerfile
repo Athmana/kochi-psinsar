@@ -9,7 +9,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Download and silently install SNAP
-ARG SNAP_URL
+ARG SNAP_URL="https://download.esa.int/step/snap/13.0/installers/esa-snap_sentinel_linux-13.0.0.sh"
 COPY snap_varfile /tmp/snap_varfile
 RUN wget -q -O /tmp/snap_installer.sh "$SNAP_URL" \
     && chmod +x /tmp/snap_installer.sh \
